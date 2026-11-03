@@ -1,0 +1,22 @@
+{
+  "name": "yet-another-sublime-theme",
+  "displayName": "Yet Another Sublime Theme",
+  "description": "A VSCode theme that accurately reproduces Sublime Text's Mariana theme for multiple languages.",
+  "version": "1.0.0",
+  "publisher": "User",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mariana",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Mariana-color-theme.json"
+      }
+    ]
+  }
+}

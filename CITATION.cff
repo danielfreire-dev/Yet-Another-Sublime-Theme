@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this template, please cite it using these metadata."
+title: "Yet Another Sublime Theme"
+type: Theme
+authors:
+  - family-names: "Freire"
+    given-names: "Daniel"
+    website: "https://daniel-freire.com"
+url: "https://daniel-freire.com"
+repository-code: "https://github.com/danielfreire-dev/Yet-Another-Sublime-Theme"
+license: GNU
+keywords:
+  - Theme
+  - Mariana
+  - Sublime
