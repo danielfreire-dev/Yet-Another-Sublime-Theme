@@ -150,7 +150,7 @@ Package and install with `pnpm`:
 
 ```bash
 pnpm dlx @vscode/vsce package --no-dependencies
-code --install-extension sublime-theme-wayland-users-1.0.0.vsix --force
+code --install-extension sublime-theme-for-wayland-1.0.0.vsix --force
 ```
 
 Then select **Mariana** under **Color Theme** (`Ctrl+K Ctrl+T`).
